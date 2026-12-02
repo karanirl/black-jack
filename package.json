@@ -1,0 +1,9 @@
+{
+  "name": "blackjack-casino-night",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private multiplayer Blackjack tournament with virtual chips",
+  "main": "server.js",
+  "scripts": {"start": "node server.js", "dev": "node server.js"},
+  "dependencies": {"express": "^4.21.2", "socket.io": "^4.8.1"}
+}
